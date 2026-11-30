@@ -2,17 +2,17 @@
 <BlogWidget
 	card
 	dim
-	title="博客/技术社区"
-	bg-img="https://p.qlogo.cn/gh/169994096/169994096/100/"
+	title="公益推广"
+	bg-img=""
 	bg-aside
 >
 	<div class="title text-creative">
-		纸网接入点
+		壹个村小
 	</div>
 
 	<Tip copy icon :tip-options="{ placement: 'left' }">
-		<Icon name="ri:qq-fill" />
-		<span>169994096</span>
+		<Icon name="tabler:world" />
+		<span>www.one-school.org</span>
 	</Tip>
 </BlogWidget>
 </template>

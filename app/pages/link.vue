@@ -44,11 +44,7 @@ const copyFields = {
 		</div>
 	</template>
 	<template #tab2>
-		<ContentRenderer
-			v-if="postLink"
-			:value="postLink"
-			class="article"
-		/>
+		<ContentRenderer v-if="postLink" :value="postLink" class="article" />
 		<p v-else class="text-center">
 			可于 link.md 配置友链补充说明。
 		</p>

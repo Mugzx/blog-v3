@@ -72,6 +72,7 @@ export const mainDomainIcons: Record<string, string> = {
 	'netlify.app': 'simple-icons:netlify',
 	'pages.dev': 'simple-icons:cloudflare',
 	'qq.com': 'ri:qq-fill',
+	't.me': 'ri:telegram-fill',
 	'taobao.com': 'ri:taobao-fill',
 	'thisis.host': 'tabler:star-filled',
 	'tmall.com': 'ri:taobao-fill',
@@ -85,6 +86,7 @@ export const mainDomainIcons: Record<string, string> = {
 // @keep-sorted
 export const domainIcons: Record<string, string> = {
 	'developer.mozilla.org': 'simple-icons:mdnwebdocs',
+	'developers.cloudflare.com': 'simple-icons:cloudflare',
 	'h5.qzone.qq.com': 'simple-icons:qzone',
 	'mp.weixin.qq.com': 'ri:wechat-fill',
 }

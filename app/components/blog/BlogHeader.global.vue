@@ -29,7 +29,7 @@ const appConfig = useAppConfig()
 	<div v-if="appConfig.header.showTitle" class="blog-text">
 		<component :is="tag" class="header-title">
 			<span
-				v-for="(char, charIndex) in appConfig.title"
+				v-for="(char, charIndex) in appConfig.author.name"
 				:key="charIndex"
 				class="split-char"
 				:style="getFixedDelay((charIndex + 1) * .1)"
