@@ -19,7 +19,7 @@ references:
   - title: Clash.Meta DNS 配置指南 - AA博客
     link: https://blog.akise.app/posts/clash-dns-configure/
   - title: 节点域名、Hosts 与私有 DNS 联动模型
-    link: https://xvsvtsama.github.io/mihomo-config-self/proxy-infrastructure-domain-protection-model.html
+    link: https://xvsvtsama.github.io/XVSVT-Clash-Config/proxy-infrastructure-domain-protection-model.html
   - title: Linux配置mihomo代理并开启TUN模式 | 小贺同学的blog
     link: https://zfxt.top/posts/70b7a805/index.html
   - title: Mihomo使用入门 - SA的自留地 & 重启计划
